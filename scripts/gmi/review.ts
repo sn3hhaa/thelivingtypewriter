@@ -130,7 +130,6 @@ mkdirSync(outDir, { recursive: true });
 const stamp = new Date().toISOString();
 const outFile = join(outDir, `${stamp.replace(/[:.]/g, '-')}-${task}.md`);
 writeFileSync(outFile, res.content);
-writeFileSync(outFile.replace(/\.md$/, '.raw.json'), JSON.stringify({ id: res.id, model: res.model, usage: res.usage, raw: res.raw }, null, 2));
 
 // Re-read just before writing so parallel runs don't overwrite each other's entries.
 const latest: LedgerEntry[] = existsSync(LEDGER) ? JSON.parse(readFileSync(LEDGER, 'utf8')) : [];
