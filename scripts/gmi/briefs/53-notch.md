@@ -1,0 +1,1 @@
+# Wider right notch — `body.ts` (attached). Copy verbatim except: `RIGHT_SPILL = { x0: 2.35, x1: 3.6 } as const` (the low lip/front lip split follows it automatically if built from RIGHT_SPILL; if not, update those extrusions to use RIGHT_SPILL.x0 / x1).

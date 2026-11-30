@@ -1,0 +1,4 @@
+# Philodendron like the reference — `philodendron.ts` (attached; image LEFT reference right side, RIGHT ours)
+
+Reference: TWO long heart-shaped leaves (pointed tip, deep basal lobes, length ~1.5x width), glossy olive (#5E8A43) with cream veins, overlapping diagonally at the paper right edge just above the right roller end: the upper leaf tilted up-left, the lower one pointing down-right over the roller end. Ours: three broad ovals, one lying flat on the roller (looks odd).
+Return the complete file: exactly 2 leaves, `heartLeaf({ length: L, widthRatio: 0.6, lobe: 0.34, fold: 0.28, curl: 0.12, segT: 48, segR: 12 })`, L = 1.7 and 1.5, `leafMaterial("#5E8A43", "#F0EDC2", 1.0)`; petioles at (3.55, 6.1, -3.85) and (3.75, 5.05, -3.55); upper tip direction (-0.35, 1, 0) in the paper plane, lower tip direction (0.8, -0.5, 0.2); both faces turned toward the camera (0.5, 0.5, 0.87); short stems hidden behind; gentle sway osc(t, 2, phase) <= 3 deg. No leaf lies flat.

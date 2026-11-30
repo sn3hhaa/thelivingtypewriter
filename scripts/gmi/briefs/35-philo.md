@@ -1,0 +1,4 @@
+# Philodendron placement and colour — `philodendron.ts` (attached; image LEFT reference, RIGHT ours)
+
+Reference: three big olive / yellow-green leaves (#6E8F45 base, cream veins) hugging the RIGHT EDGE of the paper: the top leaf overlaps the paper corner at about two-thirds of the sheet height, pointing up-left; the middle leaf below it pointing right; the lowest leaf overlapping the roller end. Short stems, NOT tall poles. Ours stand high on long thin stems in dark green.
+Return the file identical except: leaf material `leafMaterial("#6E8F45", "#EDEBC0", 0.9)`; petiole positions (3.55, 6.6, -3.95), (3.95, 5.6, -3.8), (3.7, 4.75, -3.3); stems only 0.5 long, hidden behind the leaves; leaf lengths 1.6 / 1.4 / 1.2; tips pointing up-left (-25 deg), right (+50 deg) and down-right (+100 deg) in the paper plane, faces toward the camera.

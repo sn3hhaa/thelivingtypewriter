@@ -1,0 +1,31 @@
+{
+  "name": "thelivingtypewriter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A living isometric typewriter: a 15-second seamless Three.js loop whose scene code was written by Gemini 4 Carbon on GMI Cloud.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "stills": "node scripts/rendering/render.mjs --stills",
+    "render:preview": "node scripts/rendering/render.mjs --w 960 --h 540 --out output/previews/animation-preview.mp4",
+    "render": "node scripts/rendering/render.mjs --ss 2 --crf 16 --out film/the-living-typewriter.mp4",
+    "compare": "node scripts/rendering/compare.mjs",
+    "gmi:models": "node scripts/gmi/models.ts",
+    "gmi:task": "node scripts/gmi/review.ts --model google/gemini-4-carbon",
+    "gmi:apply": "node scripts/gmi/apply.ts"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/three": "^0.187.0",
+    "playwright": "^1.65.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.7"
+  }
+}

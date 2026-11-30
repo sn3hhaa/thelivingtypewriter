@@ -1,0 +1,3 @@
+# Vines: distinct chains, richer greens — `vines.ts` (attached; images: reference vines vs ours)
+
+Ours (right side especially) reads as a flat pale hedge. Reference: separate CHAINS of round leaves on visible stems, varied greens with darker leaves and lighter highlights. Return the file identical except: instance colours 30% #3F6B3A, 30% #5E8A43, 25% #7FA65A, 15% #A9C46A; leaf scale 0.22-0.32; spacing along strands 0.15; leaf side offset 0.1; tilt each leaf face 35 deg further toward the camera so leaves read as rounded shapes; material `paint("#ffffff", { side: THREE.DoubleSide, rough: 0.5 })`. Keep strands, motion and stems.

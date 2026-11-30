@@ -1,0 +1,1 @@
+# Neck seam — `bird.ts` (attached). Copy verbatim except: add a white neck filler so no gap opens when the head nods — a sphere r 0.28 (same material as the body, C.bird) as a child of `bird` at (0, 1.0, 0), i.e. at the head pivot. Nothing else.

@@ -1,0 +1,2931 @@
+[
+  {
+    "timestamp": "2026-11-30T15:00:15.834Z",
+    "model": "gemini-4-carbon",
+    "task": "01a-body",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/scene/world.ts",
+      "src/animation/loop.ts",
+      "src/camera/isometric.ts",
+      "src/lighting/lights.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/shapes.ts",
+      "src/components/typewriter/body.ts",
+      "src/components/typewriter/keyboard.ts"
+    ],
+    "images": [
+      "assets/reference/reference.jpg",
+      "output/stills/structure_t0.00.png"
+    ],
+    "inputTokens": 14002,
+    "outputTokens": 2401,
+    "estimatedCostUsd": 0.104028,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301500074276103368268d9d6HLPyL0U5",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-00-15-834Z-01a-body.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:01:11.762Z",
+    "model": "gemini-4-carbon",
+    "task": "01a-body-v2",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/scene/world.ts",
+      "src/animation/loop.ts",
+      "src/camera/isometric.ts",
+      "src/lighting/lights.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/shapes.ts",
+      "src/components/typewriter/body.ts",
+      "src/components/typewriter/keyboard.ts"
+    ],
+    "images": [
+      "assets/reference/reference.jpg",
+      "output/stills/structure_t0.00.png"
+    ],
+    "inputTokens": 14240,
+    "outputTokens": 3430,
+    "estimatedCostUsd": 0.12556,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301501022009931228268d9d60rQ0CIW4",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-01-11-762Z-01a-body-v2.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:03:12.750Z",
+    "model": "gemini-4-carbon",
+    "task": "01-keyboard",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/geometry/shapes.ts",
+      "src/components/typewriter/keyboard.ts"
+    ],
+    "images": [
+      "assets/reference/reference.jpg",
+      "output/stills/structure_t0.00.png"
+    ],
+    "inputTokens": 8629,
+    "outputTokens": 1461,
+    "estimatedCostUsd": 0.063736,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301503048204723888268d9d6FbZVJh2V",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-03-12-750Z-01-keyboard.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:03:16.846Z",
+    "model": "gemini-4-carbon",
+    "task": "01-framing",
+    "files": [
+      "src/camera/isometric.ts",
+      "src/lighting/lights.ts",
+      "src/materials/palette.ts"
+    ],
+    "images": [
+      "assets/reference/reference.jpg",
+      "output/stills/structure_t0.00.png"
+    ],
+    "inputTokens": 5667,
+    "outputTokens": 1162,
+    "estimatedCostUsd": 0.045908,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301503088785113868268d9d6yQUKNRKc",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-03-16-846Z-01-framing.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:03:17.932Z",
+    "model": "gemini-4-carbon",
+    "task": "01-body",
+    "files": [
+      "src/scene/layout.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/shapes.ts",
+      "src/components/typewriter/body.ts"
+    ],
+    "images": [
+      "assets/reference/reference.jpg",
+      "output/stills/structure_t0.00.png"
+    ],
+    "inputTokens": 10214,
+    "outputTokens": 3203,
+    "estimatedCostUsd": 0.104916,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301503048922867308268d9d6uvkdGoLU",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-03-17-932Z-01-body.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:04:32.250Z",
+    "model": "gemini-4-carbon",
+    "task": "02-fix-keyboard",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/geometry/shapes.ts",
+      "src/components/typewriter/keyboard.ts"
+    ],
+    "images": [
+      "assets/reference/reference.jpg",
+      "output/stills/structure_t0.00.png"
+    ],
+    "inputTokens": 8568,
+    "outputTokens": 1708,
+    "estimatedCostUsd": 0.068432,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301504258292902808268d9d69URYeLtb",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-04-32-250Z-02-fix-keyboard.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:04:33.851Z",
+    "model": "gemini-4-carbon",
+    "task": "02-fix-body",
+    "files": [
+      "src/scene/layout.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/shapes.ts",
+      "src/components/typewriter/body.ts"
+    ],
+    "images": [
+      "assets/reference/reference.jpg",
+      "output/stills/structure_t0.00.png"
+    ],
+    "inputTokens": 9786,
+    "outputTokens": 2910,
+    "estimatedCostUsd": 0.097344,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301504252385880978268d9d6nNy6vVwy",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-04-33-851Z-02-fix-body.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:11:41.241Z",
+    "model": "gemini-4-carbon",
+    "task": "03-fix-keyboard",
+    "files": [
+      "src/scene/layout.ts",
+      "src/geometry/shapes.ts",
+      "src/components/typewriter/keyboard.ts"
+    ],
+    "images": [
+      "assets/reference/reference.jpg",
+      "output/stills/structure_t0.00.png"
+    ],
+    "inputTokens": 7302,
+    "outputTokens": 1812,
+    "estimatedCostUsd": 0.065448,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301511340779946048268d9d6sc6mDlQM",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-11-41-241Z-03-fix-keyboard.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:11:42.012Z",
+    "model": "gemini-4-carbon",
+    "task": "03-fix-body",
+    "files": [
+      "src/scene/layout.ts",
+      "src/materials/palette.ts",
+      "src/geometry/shapes.ts",
+      "src/components/typewriter/body.ts"
+    ],
+    "images": [
+      "assets/reference/reference.jpg",
+      "output/stills/structure_t0.00.png"
+    ],
+    "inputTokens": 8493,
+    "outputTokens": 2117,
+    "estimatedCostUsd": 0.076312,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301511334932065748268d9d6YIGhogdt",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-11-42-012Z-03-fix-body.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:12:13.527Z",
+    "model": "gemini-4-carbon",
+    "task": "01b-paper",
+    "files": [
+      "src/scene/layout.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/materials/textures.ts",
+      "src/geometry/shapes.ts",
+      "src/components/typewriter/carriage.ts",
+      "src/components/typewriter/paper.ts"
+    ],
+    "images": [
+      "assets/reference/reference.jpg",
+      "output/stills/structure_t0.00.png"
+    ],
+    "inputTokens": 10976,
+    "outputTokens": 2491,
+    "estimatedCostUsd": 0.093724,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301512041165596838268d9d6Bb2Eg8N2",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-12-13-527Z-01b-paper.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:13:13.947Z",
+    "model": "gemini-4-carbon",
+    "task": "04-keys",
+    "files": [
+      "src/scene/layout.ts",
+      "src/geometry/shapes.ts",
+      "src/components/typewriter/keyboard.ts"
+    ],
+    "images": [
+      "assets/reference/reference.jpg",
+      "output/stills/water_t0.00.png"
+    ],
+    "inputTokens": 7363,
+    "outputTokens": 1509,
+    "estimatedCostUsd": 0.059632,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301513065060313368268d9d64sbhttl3",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-13-13-947Z-04-keys.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:13:15.836Z",
+    "model": "gemini-4-carbon",
+    "task": "04-paper",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/materials/textures.ts",
+      "src/geometry/shapes.ts",
+      "src/components/typewriter/carriage.ts",
+      "src/components/typewriter/paper.ts"
+    ],
+    "images": [
+      "assets/reference/reference.jpg",
+      "output/stills/water_t0.00.png"
+    ],
+    "inputTokens": 10552,
+    "outputTokens": 2346,
+    "estimatedCostUsd": 0.089128,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301513064581368338268d9d6ZwvnvXg1",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-13-15-836Z-04-paper.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:13:17.678Z",
+    "model": "gemini-4-carbon",
+    "task": "04-waterfall",
+    "files": [
+      "src/shaders/common.glsl",
+      "src/shaders/waterfall.frag",
+      "src/materials/water.ts"
+    ],
+    "images": [
+      "assets/reference/reference.jpg",
+      "output/stills/water_t0.00.png"
+    ],
+    "inputTokens": 7598,
+    "outputTokens": 2659,
+    "estimatedCostUsd": 0.083572,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301513082631801128268d9d6fGMasj7L",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-13-17-678Z-04-waterfall.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:15:46.953Z",
+    "model": "gemini-4-carbon",
+    "task": "05-fix-code",
+    "files": [
+      "src/shaders/common.glsl",
+      "src/shaders/waterfall.frag",
+      "src/components/typewriter/paper.ts",
+      "src/components/typewriter/carriage.ts"
+    ],
+    "images": [],
+    "inputTokens": 5410,
+    "outputTokens": 2484,
+    "estimatedCostUsd": 0.07132,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301515407738292438268d9d6shRIRXFo",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-15-46-953Z-05-fix-code.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:16:41.390Z",
+    "model": "gemini-4-carbon",
+    "task": "06-koi",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/components/typewriter/keyboard.ts"
+    ],
+    "images": [
+      "assets/reference/reference.jpg",
+      "output/stills/water_t0.00.png"
+    ],
+    "inputTokens": 8766,
+    "outputTokens": 1075,
+    "estimatedCostUsd": 0.056564,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301516359118319428268d9d6yHBIJCRz",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-16-41-390Z-06-koi.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:16:44.653Z",
+    "model": "gemini-4-carbon",
+    "task": "06-plants",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/leaf.ts",
+      "src/geometry/shapes.ts"
+    ],
+    "images": [
+      "assets/reference/reference.jpg",
+      "output/stills/water_t0.00.png"
+    ],
+    "inputTokens": 9201,
+    "outputTokens": 1296,
+    "estimatedCostUsd": 0.062724,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301516375165136268268d9d6jdXSfI8j",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-16-44-653Z-06-plants.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:16:47.590Z",
+    "model": "gemini-4-carbon",
+    "task": "06-bird",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/shapes.ts",
+      "src/components/environment/index.ts"
+    ],
+    "images": [
+      "assets/reference/reference.jpg",
+      "output/stills/water_t0.00.png"
+    ],
+    "inputTokens": 8258,
+    "outputTokens": 1389,
+    "estimatedCostUsd": 0.060812,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301516400930451768268d9d6EWuE4yFm",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-16-47-590Z-06-bird.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:17:55.463Z",
+    "model": "gemini-4-carbon",
+    "task": "07-koi",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/components/typewriter/keyboard.ts",
+      "src/components/fish/koi.ts"
+    ],
+    "images": [
+      "assets/reference/reference.jpg",
+      "output/stills/full_t0.00.png"
+    ],
+    "inputTokens": 9860,
+    "outputTokens": 1143,
+    "estimatedCostUsd": 0.0623,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301517500278160988268d9d6dUByW9gf",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-17-55-463Z-07-koi.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:17:57.138Z",
+    "model": "gemini-4-carbon",
+    "task": "07-plants",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/leaf.ts",
+      "src/components/plants/plants.ts"
+    ],
+    "images": [
+      "assets/reference/reference.jpg",
+      "output/stills/full_t0.00.png"
+    ],
+    "inputTokens": 9576,
+    "outputTokens": 1556,
+    "estimatedCostUsd": 0.069424,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301517498167449158268d9d6MvSFKzJK",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-17-57-138Z-07-plants.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:17:58.057Z",
+    "model": "gemini-4-carbon",
+    "task": "07-bird",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/leaf.ts",
+      "src/geometry/shapes.ts",
+      "src/components/environment/bird.ts",
+      "src/components/environment/planter.ts"
+    ],
+    "images": [
+      "assets/reference/reference.jpg",
+      "output/stills/full_t0.00.png"
+    ],
+    "inputTokens": 10248,
+    "outputTokens": 1392,
+    "estimatedCostUsd": 0.068832,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301517510488885238268d9d6Wk1vjQKw",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-17-58-057Z-07-bird.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:19:09.129Z",
+    "model": "gemini-4-carbon",
+    "task": "08-koi",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/components/fish/koi.ts"
+    ],
+    "images": [],
+    "inputTokens": 5770,
+    "outputTokens": 1601,
+    "estimatedCostUsd": 0.0551,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301519034905410558268d9d6kHAmjbDh",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-19-09-129Z-08-koi.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:26:43.605Z",
+    "model": "gemini-4-carbon",
+    "task": "09-philo",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/leaf.ts"
+    ],
+    "images": [
+      "output/tmp/ref/philo.png",
+      "output/previews/wip-carbon-frame.png"
+    ],
+    "inputTokens": 8187,
+    "outputTokens": 880,
+    "estimatedCostUsd": 0.050348,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301526377523694008268d9d6RR0SLQxa",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-26-43-605Z-09-philo.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:26:45.920Z",
+    "model": "gemini-4-carbon",
+    "task": "09-bird",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/leaf.ts",
+      "src/components/environment/bird.ts"
+    ],
+    "images": [
+      "output/tmp/ref/bird.png",
+      "output/previews/wip-carbon-frame.png"
+    ],
+    "inputTokens": 8982,
+    "outputTokens": 1301,
+    "estimatedCostUsd": 0.061948,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301526394344589208268d9d68uv73Sps",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-26-45-920Z-09-bird.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:26:46.286Z",
+    "model": "gemini-4-carbon",
+    "task": "09-koi-geometry",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts"
+    ],
+    "images": [
+      "output/tmp/ref/koi.png",
+      "assets/reference/reference.jpg"
+    ],
+    "inputTokens": 7616,
+    "outputTokens": 1761,
+    "estimatedCostUsd": 0.065684,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301526349760457768268d9d66Xr6KNUz",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-26-46-286Z-09-koi-geometry.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:26:46.863Z",
+    "model": "gemini-4-carbon",
+    "task": "09-koi-place",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts"
+    ],
+    "images": [
+      "output/tmp/ref/koi.png",
+      "output/previews/wip-carbon-frame.png"
+    ],
+    "inputTokens": 7482,
+    "outputTokens": 956,
+    "estimatedCostUsd": 0.049048,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301526351911267758268d9d6JP7mUqx4",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-26-46-863Z-09-koi-place.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:26:49.946Z",
+    "model": "gemini-4-carbon",
+    "task": "09-vines",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/leaf.ts"
+    ],
+    "images": [
+      "output/tmp/ref/vines-left.png",
+      "output/tmp/ref/vines-right.png",
+      "output/previews/wip-carbon-frame.png"
+    ],
+    "inputTokens": 9673,
+    "outputTokens": 1130,
+    "estimatedCostUsd": 0.061292,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301526356395166818268d9d6vWLbIz9N",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-26-49-946Z-09-vines.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:27:46.549Z",
+    "model": "gemini-4-carbon",
+    "task": "10-koi-fix",
+    "files": [
+      "src/scene/layout.ts",
+      "src/components/fish/koiGeometry.ts",
+      "src/components/fish/koi.ts"
+    ],
+    "images": [],
+    "inputTokens": 5272,
+    "outputTokens": 914,
+    "estimatedCostUsd": 0.039368,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301527423088931958268d9d6WTe6XwzB",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-27-46-549Z-10-koi-fix.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:27:52.446Z",
+    "model": "gemini-4-carbon",
+    "task": "10-vines-fix",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/leaf.ts",
+      "src/components/plants/vines.ts"
+    ],
+    "images": [
+      "output/tmp/ref/vines-left.png",
+      "output/tmp/ref/vines-right.png",
+      "output/stills/r10.png"
+    ],
+    "inputTokens": 10778,
+    "outputTokens": 1632,
+    "estimatedCostUsd": 0.075752,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301527434645976038268d9d6MC9hQ2Be",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-27-52-446Z-10-vines-fix.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:29:10.235Z",
+    "model": "gemini-4-carbon",
+    "task": "11-vines",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/components/plants/vines.ts"
+    ],
+    "images": [],
+    "inputTokens": 6553,
+    "outputTokens": 1658,
+    "estimatedCostUsd": 0.059372,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301529051585530818268d9d6ccNzXyr1",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-29-10-235Z-11-vines.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:29:15.363Z",
+    "model": "gemini-4-carbon",
+    "task": "11-pool",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/materials/water.ts",
+      "src/components/typewriter/body.ts",
+      "src/components/water/index.ts"
+    ],
+    "images": [
+      "output/tmp/ref/pool.png",
+      "output/tmp/cur-pool.png"
+    ],
+    "inputTokens": 16474,
+    "outputTokens": 1905,
+    "estimatedCostUsd": 0.103996,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301529084878294638268d9d6N60cmwv8",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-29-15-363Z-11-pool.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:29:16.388Z",
+    "model": "gemini-4-carbon",
+    "task": "11-koi",
+    "files": [
+      "src/scene/layout.ts",
+      "src/components/fish/koi.ts"
+    ],
+    "images": [
+      "output/tmp/ref/koi.png",
+      "output/tmp/zoom.png"
+    ],
+    "inputTokens": 5777,
+    "outputTokens": 982,
+    "estimatedCostUsd": 0.042748,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301529063478260788268d9d66zDUlldE",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-29-16-388Z-11-koi.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:30:43.781Z",
+    "model": "gemini-4-carbon",
+    "task": "12-pool-vines",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/materials/water.ts",
+      "src/components/water/pool.ts",
+      "src/components/plants/vines.ts"
+    ],
+    "images": [
+      "output/tmp/ref/pool.png",
+      "output/tmp/ref/vines-left.png",
+      "output/stills/r12.png"
+    ],
+    "inputTokens": 13199,
+    "outputTokens": 2852,
+    "estimatedCostUsd": 0.109836,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301530342018176828268d9d6Cvf08KBG",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-30-43-781Z-12-pool-vines.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:33:09.248Z",
+    "model": "gemini-4-carbon",
+    "task": "13-canyon",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/materials/textures.ts",
+      "src/components/typewriter/paper.ts"
+    ],
+    "images": [
+      "output/tmp/ref/canyon.png",
+      "output/stills/r13.png"
+    ],
+    "inputTokens": 8661,
+    "outputTokens": 1182,
+    "estimatedCostUsd": 0.058284,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301532542491308918268d9d6qapi96MN",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-33-09-248Z-13-canyon.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:33:12.125Z",
+    "model": "gemini-4-carbon",
+    "task": "13-vines",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/leaf.ts",
+      "src/components/plants/vines.ts"
+    ],
+    "images": [
+      "output/tmp/ref/vines-left.png",
+      "output/tmp/ref/vines-right.png",
+      "output/stills/r13.png"
+    ],
+    "inputTokens": 11706,
+    "outputTokens": 2004,
+    "estimatedCostUsd": 0.086904,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301532546927047258268d9d6oHNHfG8Y",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-33-12-125Z-13-vines.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:33:59.576Z",
+    "model": "gemini-4-carbon",
+    "task": "14-cleanup",
+    "files": [
+      "src/components/plants/philodendron.ts",
+      "src/components/plants/vines.ts",
+      "src/components/water/pool.ts"
+    ],
+    "images": [],
+    "inputTokens": 6064,
+    "outputTokens": 4480,
+    "estimatedCostUsd": 0.113856,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301533487437277388268d9d6mJJneqTd",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-33-59-576Z-14-cleanup.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:34:00.713Z",
+    "model": "gemini-4-carbon",
+    "task": "14-canyon",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/scene/types.ts",
+      "src/materials/textures.ts",
+      "src/components/typewriter/paper.ts"
+    ],
+    "images": [
+      "output/stills/r14.png"
+    ],
+    "inputTokens": 7934,
+    "outputTokens": 1239,
+    "estimatedCostUsd": 0.056516,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301533487134930788268d9d6ll9qLcxa",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-34-00-713Z-14-canyon.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:35:22.423Z",
+    "model": "gemini-4-carbon",
+    "task": "15-canyon",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/materials/textures.ts",
+      "src/components/typewriter/paper.ts"
+    ],
+    "images": [
+      "output/tmp/canyon-compare.png",
+      "output/stills/r16.png"
+    ],
+    "inputTokens": 8620,
+    "outputTokens": 1044,
+    "estimatedCostUsd": 0.05536,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301535090047507088268d9d6kZL8NQvw",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-35-22-423Z-15-canyon.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:35:26.944Z",
+    "model": "gemini-4-carbon",
+    "task": "15-philo",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/leaf.ts",
+      "src/components/plants/philodendron.ts"
+    ],
+    "images": [
+      "output/tmp/ref/philo.png",
+      "output/stills/r16.png"
+    ],
+    "inputTokens": 8824,
+    "outputTokens": 868,
+    "estimatedCostUsd": 0.052656,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301535106766983598268d9d6ZxyKHwuG",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-35-26-944Z-15-philo.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:35:29.233Z",
+    "model": "gemini-4-carbon",
+    "task": "15-cascade",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/materials/water.ts",
+      "src/geometry/ribbon.ts",
+      "src/components/typewriter/paper.ts",
+      "src/components/water/index.ts"
+    ],
+    "images": [
+      "output/tmp/canyon-compare.png",
+      "output/stills/r16.png"
+    ],
+    "inputTokens": 14778,
+    "outputTokens": 4097,
+    "estimatedCostUsd": 0.141052,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301535094671009578268d9d6ojQA2wgH",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-35-29-233Z-15-cascade.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:36:20.378Z",
+    "model": "gemini-4-carbon",
+    "task": "16-canyon-cascade",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/materials/textures.ts",
+      "src/components/typewriter/paper.ts",
+      "src/components/water/index.ts"
+    ],
+    "images": [],
+    "inputTokens": 9098,
+    "outputTokens": 4051,
+    "estimatedCostUsd": 0.117412,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301536099032652458268d9d6d6WGd3Rk",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-36-20-378Z-16-canyon-cascade.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:37:34.114Z",
+    "model": "gemini-4-carbon",
+    "task": "17-koi",
+    "files": [
+      "src/scene/layout.ts",
+      "src/components/fish/koi.ts"
+    ],
+    "images": [
+      "output/tmp/ref/koi.png"
+    ],
+    "inputTokens": 4653,
+    "outputTokens": 1025,
+    "estimatedCostUsd": 0.039112,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301537265426760798268d9d64uXZDSiN",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-37-34-114Z-17-koi.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:37:35.720Z",
+    "model": "gemini-4-carbon",
+    "task": "17-waterfall",
+    "files": [
+      "src/shaders/common.glsl",
+      "src/shaders/waterfall.frag"
+    ],
+    "images": [
+      "output/tmp/ref/canyon.png",
+      "output/tmp/canyon-compare.png"
+    ],
+    "inputTokens": 5716,
+    "outputTokens": 814,
+    "estimatedCostUsd": 0.039144,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301537258305490728268d9d6sf9fN5Q8",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-37-35-720Z-17-waterfall.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:37:41.386Z",
+    "model": "gemini-4-carbon",
+    "task": "17-layout",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/components/typewriter/paper.ts",
+      "src/components/water/index.ts"
+    ],
+    "images": [
+      "output/tmp/canyon-compare.png",
+      "output/stills/r18.png"
+    ],
+    "inputTokens": 10401,
+    "outputTokens": 4106,
+    "estimatedCostUsd": 0.123724,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301537259582883118268d9d6J5XR0y3W",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-37-41-386Z-17-layout.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:39:02.182Z",
+    "model": "gemini-4-carbon",
+    "task": "18-pool",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/materials/water.ts",
+      "src/components/water/pool.ts"
+    ],
+    "images": [
+      "output/tmp/ref/pool.png"
+    ],
+    "inputTokens": 9624,
+    "outputTokens": 1638,
+    "estimatedCostUsd": 0.071256,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301538533609263318268d9d6J2eRF5lj",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-39-02-182Z-18-pool.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:39:07.066Z",
+    "model": "gemini-4-carbon",
+    "task": "18-bird-body",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/shapes.ts",
+      "src/components/environment/bird.ts",
+      "src/components/typewriter/body.ts"
+    ],
+    "images": [
+      "output/tmp/ref/bird.png",
+      "output/tmp/ref/vines-left.png",
+      "output/stills/r19.png"
+    ],
+    "inputTokens": 12436,
+    "outputTokens": 3457,
+    "estimatedCostUsd": 0.118884,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301538540574851198268d9d6D6MVLJYU",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-39-07-066Z-18-bird-body.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:40:05.485Z",
+    "model": "gemini-4-carbon",
+    "task": "19-polish",
+    "files": [
+      "src/scene/layout.ts",
+      "src/materials/palette.ts",
+      "src/materials/water.ts",
+      "src/components/water/index.ts",
+      "src/components/water/cascade.ts"
+    ],
+    "images": [
+      "output/tmp/ref/koi.png",
+      "assets/reference/reference.jpg",
+      "output/stills/r20.png"
+    ],
+    "inputTokens": 12611,
+    "outputTokens": 4698,
+    "estimatedCostUsd": 0.144404,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301539426185977018268d9d6SUlMjpSz",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-40-05-485Z-19-polish.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:44:59.245Z",
+    "model": "gemini-4-carbon",
+    "task": "20-bird",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/leaf.ts",
+      "src/components/environment/bird.ts"
+    ],
+    "images": [
+      "output/tmp/cmp-bird.png"
+    ],
+    "inputTokens": 8412,
+    "outputTokens": 1438,
+    "estimatedCostUsd": 0.062408,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301544534293921858268d9d64IB7qIUV",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-44-59-245Z-20-bird.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:44:59.565Z",
+    "model": "gemini-4-carbon",
+    "task": "20-keys",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/shapes.ts",
+      "src/components/typewriter/keyboard.ts"
+    ],
+    "images": [
+      "output/tmp/cmp-keys.png"
+    ],
+    "inputTokens": 8618,
+    "outputTokens": 1580,
+    "estimatedCostUsd": 0.066072,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301544530508566068268d9d6VL6iVs78",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-44-59-565Z-20-keys.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:45:01.359Z",
+    "model": "gemini-4-carbon",
+    "task": "20-planter",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/leaf.ts",
+      "src/components/environment/planter.ts"
+    ],
+    "images": [
+      "output/tmp/cmp-planter.png"
+    ],
+    "inputTokens": 7525,
+    "outputTokens": 1113,
+    "estimatedCostUsd": 0.05236,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301544556288017628268d9d6vr8DimfY",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-45-01-359Z-20-planter.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:45:01.688Z",
+    "model": "gemini-4-carbon",
+    "task": "20-pool",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/materials/water.ts",
+      "src/components/water/pool.ts"
+    ],
+    "images": [
+      "output/tmp/cmp-pool.png"
+    ],
+    "inputTokens": 9627,
+    "outputTokens": 1667,
+    "estimatedCostUsd": 0.071848,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301544537057143808268d9d6NFqzXwC6",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-45-01-688Z-20-pool.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:45:03.369Z",
+    "model": "gemini-4-carbon",
+    "task": "20-flow",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/materials/water.ts",
+      "src/components/water/index.ts"
+    ],
+    "images": [
+      "output/tmp/cmp-pool.png",
+      "assets/reference/reference.jpg"
+    ],
+    "inputTokens": 12041,
+    "outputTokens": 3223,
+    "estimatedCostUsd": 0.112624,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301544530249320658268d9d6fuGveZOj",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-45-03-369Z-20-flow.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:45:05.085Z",
+    "model": "gemini-4-carbon",
+    "task": "20-koi-camera",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/camera/isometric.ts",
+      "src/components/fish/koi.ts",
+      "src/components/fish/koiGeometry.ts"
+    ],
+    "images": [
+      "output/tmp/ref/koi.png",
+      "output/tmp/ref/window.png",
+      "output/tmp/cur-keys.png"
+    ],
+    "inputTokens": 11524,
+    "outputTokens": 2669,
+    "estimatedCostUsd": 0.099476,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301544548509962438268d9d6pt209eh1",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-45-05-085Z-20-koi-camera.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:46:10.977Z",
+    "model": "gemini-4-carbon",
+    "task": "21-koi",
+    "files": [
+      "src/scene/layout.ts",
+      "src/components/fish/koi.ts"
+    ],
+    "images": [],
+    "inputTokens": 3708,
+    "outputTokens": 982,
+    "estimatedCostUsd": 0.034472,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301546077972109248268d9d6jETmYwzy",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-46-10-977Z-21-koi.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:46:14.199Z",
+    "model": "gemini-4-carbon",
+    "task": "21-bird",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/leaf.ts",
+      "src/components/environment/bird.ts"
+    ],
+    "images": [
+      "output/tmp/cmp-bird.png"
+    ],
+    "inputTokens": 8298,
+    "outputTokens": 1538,
+    "estimatedCostUsd": 0.063952,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301546073715410238268d9d6lsckEA5Y",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-46-14-199Z-21-bird.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:46:14.837Z",
+    "model": "gemini-4-carbon",
+    "task": "21-keys",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/shapes.ts",
+      "src/components/typewriter/keyboard.ts"
+    ],
+    "images": [
+      "output/tmp/cmp-keys.png"
+    ],
+    "inputTokens": 8659,
+    "outputTokens": 1651,
+    "estimatedCostUsd": 0.067656,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301546082541195058268d9d6aHGLXnXv",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-46-14-837Z-21-keys.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:46:56.935Z",
+    "model": "gemini-4-carbon",
+    "task": "22-spacebar",
+    "files": [
+      "src/scene/layout.ts",
+      "src/components/typewriter/keyboard.ts",
+      "src/components/environment/planter.ts"
+    ],
+    "images": [
+      "output/stills/r23.png"
+    ],
+    "inputTokens": 6390,
+    "outputTokens": 2778,
+    "estimatedCostUsd": 0.08112,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301546463066301568268d9d6L0YtdTk2",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-46-56-935Z-22-spacebar.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:53:43.667Z",
+    "model": "gemini-4-carbon",
+    "task": "23-bird",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/leaf.ts",
+      "src/components/environment/bird.ts"
+    ],
+    "images": [
+      "output/tmp/cmp-bird.png"
+    ],
+    "inputTokens": 8643,
+    "outputTokens": 1465,
+    "estimatedCostUsd": 0.063872,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301553371174657508268d9d6MxopztbK",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-53-43-667Z-23-bird.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:53:44.525Z",
+    "model": "gemini-4-carbon",
+    "task": "23-keys",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/shapes.ts",
+      "src/components/typewriter/keyboard.ts"
+    ],
+    "images": [
+      "output/tmp/cmp-keys.png"
+    ],
+    "inputTokens": 8854,
+    "outputTokens": 1742,
+    "estimatedCostUsd": 0.070256,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301553374167969658268d9d6IQb65pte",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-53-44-525Z-23-keys.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:53:45.527Z",
+    "model": "gemini-4-carbon",
+    "task": "23-window",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/components/plants/vines.ts",
+      "src/components/fish/koi.ts"
+    ],
+    "images": [
+      "output/tmp/cmp-window.png"
+    ],
+    "inputTokens": 8967,
+    "outputTokens": 2741,
+    "estimatedCostUsd": 0.090688,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301553370518760008268d9d6pnNhwpdQ",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-53-45-527Z-23-window.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:54:47.887Z",
+    "model": "gemini-4-carbon",
+    "task": "24-keys",
+    "files": [
+      "src/scene/layout.ts",
+      "src/components/typewriter/keyboard.ts"
+    ],
+    "images": [
+      "output/previews/wip-frame.png"
+    ],
+    "inputTokens": 5380,
+    "outputTokens": 1570,
+    "estimatedCostUsd": 0.05292,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301554396689071608268d9d6Lr7m56Uw",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-54-47-887Z-24-keys.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:54:51.023Z",
+    "model": "gemini-4-carbon",
+    "task": "24-window",
+    "files": [
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/materials/water.ts",
+      "src/geometry/shapes.ts",
+      "src/scene/layout.ts",
+      "src/components/typewriter/body.ts",
+      "src/components/fish/koi.ts"
+    ],
+    "images": [
+      "output/tmp/ref/window.png",
+      "output/previews/wip-frame.png"
+    ],
+    "inputTokens": 13390,
+    "outputTokens": 3658,
+    "estimatedCostUsd": 0.12672,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301554392624051518268d9d6xexrcUSG",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-54-51-023Z-24-window.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:55:36.863Z",
+    "model": "gemini-4-carbon",
+    "task": "25-tank",
+    "files": [
+      "src/components/typewriter/body.ts",
+      "src/components/fish/koi.ts"
+    ],
+    "images": [],
+    "inputTokens": 4758,
+    "outputTokens": 3012,
+    "estimatedCostUsd": 0.079272,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301555294401367568268d9d6dgZVpuJN",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-55-36-863Z-25-tank.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:56:54.262Z",
+    "model": "gemini-4-carbon",
+    "task": "26-tank",
+    "files": [
+      "src/scene/layout.ts",
+      "src/geometry/shapes.ts",
+      "src/components/typewriter/body.ts"
+    ],
+    "images": [
+      "output/tmp/zoom.png"
+    ],
+    "inputTokens": 6805,
+    "outputTokens": 2211,
+    "estimatedCostUsd": 0.07144,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301556369655164128268d9d6kxxkVCLa",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-56-54-262Z-26-tank.md"
+  },
+  {
+    "timestamp": "2026-11-30T15:58:45.072Z",
+    "model": "gemini-4-carbon",
+    "task": "27-tank",
+    "files": [
+      "src/scene/layout.ts",
+      "src/geometry/shapes.ts",
+      "src/components/typewriter/body.ts",
+      "src/components/fish/koi.ts"
+    ],
+    "images": [],
+    "inputTokens": 6769,
+    "outputTokens": 2884,
+    "estimatedCostUsd": 0.084756,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301558389221473118268d9d6etFcVkyh",
+    "responseFile": "scripts/gmi/responses/2026-11-30T15-58-45-072Z-27-tank.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:01:11.417Z",
+    "model": "gemini-4-carbon",
+    "task": "28-cascade",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/materials/water.ts",
+      "src/components/water/cascade.ts"
+    ],
+    "images": [
+      "output/tmp/ref/canyon.png",
+      "output/previews/wip-frame.png"
+    ],
+    "inputTokens": 10312,
+    "outputTokens": 1139,
+    "estimatedCostUsd": 0.064028,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301601045558927658268d9d66UInv56e",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-01-11-417Z-28-cascade.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:01:12.563Z",
+    "model": "gemini-4-carbon",
+    "task": "28-paper-art",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/components/typewriter/paper.ts"
+    ],
+    "images": [
+      "output/tmp/ref/canyon.png",
+      "output/previews/wip-frame.png"
+    ],
+    "inputTokens": 8736,
+    "outputTokens": 2009,
+    "estimatedCostUsd": 0.075124,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301601040316092278268d9d65q74lzj8",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-01-12-563Z-28-paper-art.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:01:13.383Z",
+    "model": "gemini-4-carbon",
+    "task": "28-bird",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/leaf.ts",
+      "src/components/environment/bird.ts"
+    ],
+    "images": [
+      "output/tmp/ref/bird.png",
+      "output/previews/wip-frame.png"
+    ],
+    "inputTokens": 9492,
+    "outputTokens": 1483,
+    "estimatedCostUsd": 0.067628,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301601070094136678268d9d66ZXIw1FU",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-01-13-383Z-28-bird.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:01:14.830Z",
+    "model": "gemini-4-carbon",
+    "task": "28-glass-camera",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/shapes.ts",
+      "src/materials/water.ts",
+      "src/camera/isometric.ts",
+      "src/components/typewriter/body.ts"
+    ],
+    "images": [
+      "output/tmp/ref/window.png",
+      "output/previews/wip-frame.png"
+    ],
+    "inputTokens": 12527,
+    "outputTokens": 2509,
+    "estimatedCostUsd": 0.100288,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301601055550990808268d9d63EqxpTtV",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-01-14-830Z-28-glass-camera.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:02:09.240Z",
+    "model": "gemini-4-carbon",
+    "task": "29-paper-fix",
+    "files": [
+      "src/components/typewriter/paper.ts",
+      "src/components/water/cascade.ts"
+    ],
+    "images": [],
+    "inputTokens": 3155,
+    "outputTokens": 2695,
+    "estimatedCostUsd": 0.06652,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301601362762788938268d9d68xK2P0rB",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-02-09-240Z-29-paper-fix.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:03:24.898Z",
+    "model": "gemini-4-carbon",
+    "task": "30-paper-art",
+    "files": [
+      "src/animation/loop.ts",
+      "src/materials/paperArt.ts"
+    ],
+    "images": [
+      "output/tmp/ref/canyon.png",
+      "output/tmp/cur-paper.png"
+    ],
+    "inputTokens": 6123,
+    "outputTokens": 1408,
+    "estimatedCostUsd": 0.052652,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301603179056840428268d9d6dISsF0X7",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-03-24-898Z-30-paper-art.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:03:28.455Z",
+    "model": "gemini-4-carbon",
+    "task": "30-fixes",
+    "files": [
+      "src/scene/layout.ts",
+      "src/components/typewriter/body.ts",
+      "src/components/environment/bird.ts"
+    ],
+    "images": [
+      "output/previews/wip-frame.png"
+    ],
+    "inputTokens": 7218,
+    "outputTokens": 3433,
+    "estimatedCostUsd": 0.097532,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301603171493775938268d9d6m9wMWBWn",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-03-28-455Z-30-fixes.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:07:56.080Z",
+    "model": "gemini-4-carbon",
+    "task": "31-bird",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/leaf.ts",
+      "src/components/environment/bird.ts"
+    ],
+    "images": [
+      "output/compare/bird.png"
+    ],
+    "inputTokens": 8545,
+    "outputTokens": 1423,
+    "estimatedCostUsd": 0.06264,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301607496936309618268d9d69KI9IQ9b",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-07-56-080Z-31-bird.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:07:57.775Z",
+    "model": "gemini-4-carbon",
+    "task": "31-leaf",
+    "files": [
+      "src/materials/palette.ts",
+      "src/geometry/leaf.ts",
+      "src/materials/standard.ts",
+      "src/components/plants/philodendron.ts"
+    ],
+    "images": [
+      "output/compare/philodendron.png"
+    ],
+    "inputTokens": 6329,
+    "outputTokens": 1641,
+    "estimatedCostUsd": 0.058136,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301607508159296378268d9d6aLAS0Y44",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-07-57-775Z-31-leaf.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:07:58.136Z",
+    "model": "gemini-4-carbon",
+    "task": "31-paper",
+    "files": [
+      "src/animation/loop.ts",
+      "src/materials/paperArt.ts"
+    ],
+    "images": [
+      "output/compare/paper.png"
+    ],
+    "inputTokens": 5208,
+    "outputTokens": 2810,
+    "estimatedCostUsd": 0.077032,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301607494207302318268d9d6thf5IHxj",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-07-58-136Z-31-paper.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:07:58.421Z",
+    "model": "gemini-4-carbon",
+    "task": "31-koi-window",
+    "files": [
+      "src/scene/layout.ts",
+      "src/components/fish/koi.ts"
+    ],
+    "images": [
+      "output/compare/window.png"
+    ],
+    "inputTokens": 4401,
+    "outputTokens": 979,
+    "estimatedCostUsd": 0.037184,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301607525784230078268d9d6GdsrlSuw",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-07-58-421Z-31-koi-window.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:07:59.523Z",
+    "model": "gemini-4-carbon",
+    "task": "31-planter",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/leaf.ts",
+      "src/components/environment/planter.ts"
+    ],
+    "images": [
+      "output/compare/planter.png"
+    ],
+    "inputTokens": 7852,
+    "outputTokens": 1193,
+    "estimatedCostUsd": 0.055268,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301607532769698718268d9d6JlyeHx45",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-07-59-523Z-31-planter.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:08:01.948Z",
+    "model": "gemini-4-carbon",
+    "task": "31-vines",
+    "files": [
+      "src/scene/layout.ts",
+      "src/scene/types.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/geometry/leaf.ts",
+      "src/components/plants/vines.ts"
+    ],
+    "images": [
+      "output/compare/vines-left.png",
+      "output/compare/vines-right.png"
+    ],
+    "inputTokens": 8713,
+    "outputTokens": 1696,
+    "estimatedCostUsd": 0.068772,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301607547947029298268d9d6QlURSqGb",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-08-01-948Z-31-vines.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:08:42.215Z",
+    "model": "gemini-4-carbon",
+    "task": "32-leaf-fix",
+    "files": [
+      "src/materials/standard.ts"
+    ],
+    "images": [],
+    "inputTokens": 2572,
+    "outputTokens": 976,
+    "estimatedCostUsd": 0.029808,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301608387535788988268d9d6900P1MPK",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-08-42-215Z-32-leaf-fix.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:10:00.142Z",
+    "model": "gemini-4-carbon",
+    "task": "33-planter",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/components/environment/planter.ts"
+    ],
+    "images": [
+      "output/compare/planter.png"
+    ],
+    "inputTokens": 6015,
+    "outputTokens": 1158,
+    "estimatedCostUsd": 0.04722,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301609545604136678268d9d6pEgSn0Kh",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-10-00-142Z-33-planter.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:10:00.646Z",
+    "model": "gemini-4-carbon",
+    "task": "33-cascade",
+    "files": [
+      "src/components/typewriter/paper.ts",
+      "src/components/water/cascade.ts"
+    ],
+    "images": [
+      "output/compare/paper.png"
+    ],
+    "inputTokens": 4320,
+    "outputTokens": 1119,
+    "estimatedCostUsd": 0.03966,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301609555642767798268d9d6J6djN4ng",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-10-00-646Z-33-cascade.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:10:02.044Z",
+    "model": "gemini-4-carbon",
+    "task": "33-paper",
+    "files": [
+      "src/animation/loop.ts",
+      "src/materials/paperArt.ts"
+    ],
+    "images": [
+      "output/compare/paper.png"
+    ],
+    "inputTokens": 5354,
+    "outputTokens": 1746,
+    "estimatedCostUsd": 0.056336,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301609549661603598268d9d668YnBN4T",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-10-02-044Z-33-paper.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:10:03.049Z",
+    "model": "gemini-4-carbon",
+    "task": "33-keys",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/geometry/shapes.ts",
+      "src/components/typewriter/keyboard.ts"
+    ],
+    "images": [
+      "output/compare/keyboard.png"
+    ],
+    "inputTokens": 7420,
+    "outputTokens": 1376,
+    "estimatedCostUsd": 0.0572,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301609569534078138268d9d6qpiyRyqk",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-10-03-049Z-33-keys.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:10:03.411Z",
+    "model": "gemini-4-carbon",
+    "task": "33-bird",
+    "files": [
+      "src/components/environment/bird.ts"
+    ],
+    "images": [
+      "output/compare/bird.png"
+    ],
+    "inputTokens": 4057,
+    "outputTokens": 1471,
+    "estimatedCostUsd": 0.045648,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301609557544283278268d9d6vufRu97Q",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-10-03-411Z-33-bird.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:10:11.869Z",
+    "model": "gemini-4-carbon",
+    "task": "33-pool",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/components/water/pool.ts"
+    ],
+    "images": [
+      "output/compare/pool.png"
+    ],
+    "inputTokens": 6507,
+    "outputTokens": 1682,
+    "estimatedCostUsd": 0.059668,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301609590002674838268d9d6sUMKCzA4",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-10-11-869Z-33-pool.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:11:26.884Z",
+    "model": "gemini-4-carbon",
+    "task": "34-paper",
+    "files": [
+      "src/animation/loop.ts",
+      "src/materials/paperArt.ts"
+    ],
+    "images": [
+      "output/compare/paper.png"
+    ],
+    "inputTokens": 5516,
+    "outputTokens": 1562,
+    "estimatedCostUsd": 0.053304,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301611203099778108268d9d66brSf859",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-11-26-884Z-34-paper.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:11:27.520Z",
+    "model": "gemini-4-carbon",
+    "task": "34-keys",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/components/typewriter/keyboard.ts"
+    ],
+    "images": [
+      "output/compare/keyboard.png"
+    ],
+    "inputTokens": 6176,
+    "outputTokens": 1525,
+    "estimatedCostUsd": 0.055204,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301611205571012308268d9d6EYVbFAoU",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-11-27-520Z-34-keys.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:11:27.975Z",
+    "model": "gemini-4-carbon",
+    "task": "34-vines",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/geometry/leaf.ts",
+      "src/components/plants/vines.ts"
+    ],
+    "images": [
+      "output/compare/vines-left.png",
+      "output/compare/vines-right.png"
+    ],
+    "inputTokens": 8402,
+    "outputTokens": 1624,
+    "estimatedCostUsd": 0.066088,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301611204851680768268d9d6IlZsUibT",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-11-27-975Z-34-vines.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:11:32.855Z",
+    "model": "gemini-4-carbon",
+    "task": "34-planter-bird",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/components/environment/planter.ts",
+      "src/components/environment/bird.ts"
+    ],
+    "images": [
+      "output/compare/planter.png",
+      "output/compare/bird.png"
+    ],
+    "inputTokens": 8581,
+    "outputTokens": 2610,
+    "estimatedCostUsd": 0.086524,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301611212488349778268d9d6a5uT2eb6",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-11-32-855Z-34-planter-bird.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:12:30.055Z",
+    "model": "gemini-4-carbon",
+    "task": "35-vines",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/geometry/leaf.ts",
+      "src/components/plants/vines.ts"
+    ],
+    "images": [
+      "output/compare/vines-left.png",
+      "output/compare/vines-right.png"
+    ],
+    "inputTokens": 8371,
+    "outputTokens": 1602,
+    "estimatedCostUsd": 0.065524,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301612237841601968268d9d6lnT70Gtk",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-12-30-055Z-35-vines.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:12:31.525Z",
+    "model": "gemini-4-carbon",
+    "task": "35-philo",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/leaf.ts",
+      "src/components/plants/philodendron.ts"
+    ],
+    "images": [
+      "output/compare/philodendron.png"
+    ],
+    "inputTokens": 7589,
+    "outputTokens": 1818,
+    "estimatedCostUsd": 0.066716,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301612244398281388268d9d6aMR70bF1",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-12-31-525Z-35-philo.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:12:33.217Z",
+    "model": "gemini-4-carbon",
+    "task": "35-paper",
+    "files": [
+      "src/animation/loop.ts",
+      "src/materials/paperArt.ts"
+    ],
+    "images": [
+      "output/compare/paper.png"
+    ],
+    "inputTokens": 4974,
+    "outputTokens": 1633,
+    "estimatedCostUsd": 0.052556,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301612240642557878268d9d6nSPYiw9M",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-12-33-217Z-35-paper.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:13:39.826Z",
+    "model": "gemini-4-carbon",
+    "task": "36-philo",
+    "files": [
+      "src/components/plants/philodendron.ts"
+    ],
+    "images": [],
+    "inputTokens": 2229,
+    "outputTokens": 805,
+    "estimatedCostUsd": 0.025016,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301613368403259128268d9d6YR6Va8cC",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-13-39-826Z-36-philo.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:13:45.401Z",
+    "model": "gemini-4-carbon",
+    "task": "36-cascade",
+    "files": [
+      "src/scene/layout.ts",
+      "src/materials/water.ts",
+      "src/components/typewriter/paper.ts",
+      "src/components/water/cascade.ts",
+      "src/components/water/index.ts"
+    ],
+    "images": [
+      "output/compare/paper.png"
+    ],
+    "inputTokens": 10421,
+    "outputTokens": 1878,
+    "estimatedCostUsd": 0.079244,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301613372440487858268d9d6KVx9v3LD",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-13-45-401Z-36-cascade.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:14:22.643Z",
+    "model": "gemini-4-carbon",
+    "task": "37-retry",
+    "files": [
+      "src/scene/layout.ts",
+      "src/materials/water.ts",
+      "src/components/water/cascade.ts",
+      "src/components/water/index.ts"
+    ],
+    "images": [],
+    "inputTokens": 8759,
+    "outputTokens": 4243,
+    "estimatedCostUsd": 0.119896,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301614127216224938268d9d6E0sFCOIV",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-14-22-643Z-37-retry.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:15:08.442Z",
+    "model": "gemini-4-carbon",
+    "task": "38-lights",
+    "files": [
+      "src/materials/palette.ts",
+      "src/lighting/lights.ts"
+    ],
+    "images": [
+      "output/compare/full.png"
+    ],
+    "inputTokens": 4120,
+    "outputTokens": 1809,
+    "estimatedCostUsd": 0.05266,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301614569981039808268d9d6o9dEQ38I",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-15-08-442Z-38-lights.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:15:08.552Z",
+    "model": "gemini-4-carbon",
+    "task": "38-small",
+    "files": [
+      "src/scene/layout.ts",
+      "src/components/environment/bird.ts",
+      "src/components/water/index.ts"
+    ],
+    "images": [
+      "output/compare/bird.png"
+    ],
+    "inputTokens": 8109,
+    "outputTokens": 4664,
+    "estimatedCostUsd": 0.125716,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301614567547670528268d9d6dWghUqmX",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-15-08-552Z-38-small.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:16:23.686Z",
+    "model": "gemini-4-carbon",
+    "task": "39-philo",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/components/plants/philodendron.ts"
+    ],
+    "images": [
+      "output/compare/philodendron.png"
+    ],
+    "inputTokens": 6554,
+    "outputTokens": 833,
+    "estimatedCostUsd": 0.042876,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301616167645840618268d9d6wvmIWNnm",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-16-23-686Z-39-philo.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:16:26.971Z",
+    "model": "gemini-4-carbon",
+    "task": "39-carriage",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/shapes.ts",
+      "src/components/typewriter/carriage.ts"
+    ],
+    "images": [
+      "output/compare/roller.png"
+    ],
+    "inputTokens": 8047,
+    "outputTokens": 1452,
+    "estimatedCostUsd": 0.061228,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301616167162331018268d9d6MObSvuEd",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-16-26-971Z-39-carriage.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:16:28.218Z",
+    "model": "gemini-4-carbon",
+    "task": "39-koi",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/components/fish/koiGeometry.ts",
+      "src/components/fish/koi.ts"
+    ],
+    "images": [
+      "output/compare/keyboard.png"
+    ],
+    "inputTokens": 8230,
+    "outputTokens": 2286,
+    "estimatedCostUsd": 0.07864,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301616171367523428268d9d69n2KTGIm",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-16-28-218Z-39-koi.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:17:06.454Z",
+    "model": "gemini-4-carbon",
+    "task": "40-wrap",
+    "files": [
+      "src/scene/layout.ts",
+      "src/components/typewriter/carriage.ts"
+    ],
+    "images": [
+      "output/compare/roller.png"
+    ],
+    "inputTokens": 4930,
+    "outputTokens": 1445,
+    "estimatedCostUsd": 0.04862,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301616589769584978268d9d6etENSMda",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-17-06-454Z-40-wrap.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:17:46.914Z",
+    "model": "gemini-4-carbon",
+    "task": "41-vines",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/leaf.ts",
+      "src/components/plants/vines.ts"
+    ],
+    "images": [
+      "output/compare/vines-left.png",
+      "output/compare/vines-right.png"
+    ],
+    "inputTokens": 9441,
+    "outputTokens": 1737,
+    "estimatedCostUsd": 0.072504,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301617398213104028268d9d6qkhmdodr",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-17-46-914Z-41-vines.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:17:47.550Z",
+    "model": "gemini-4-carbon",
+    "task": "41-philo",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/leaf.ts",
+      "src/components/plants/philodendron.ts"
+    ],
+    "images": [
+      "output/compare/philodendron.png"
+    ],
+    "inputTokens": 7552,
+    "outputTokens": 1885,
+    "estimatedCostUsd": 0.067908,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301617400664164598268d9d6uMOn7Pke",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-17-47-550Z-41-philo.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:19:12.657Z",
+    "model": "gemini-4-carbon",
+    "task": "42-philo",
+    "files": [
+      "src/components/plants/philodendron.ts"
+    ],
+    "images": [],
+    "inputTokens": 2482,
+    "outputTokens": 844,
+    "estimatedCostUsd": 0.026808,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301619091480002448268d9d6FGbrJlES",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-19-12-657Z-42-philo.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:19:14.920Z",
+    "model": "gemini-4-carbon",
+    "task": "42-vines",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/leaf.ts",
+      "src/components/plants/vines.ts"
+    ],
+    "images": [],
+    "inputTokens": 7496,
+    "outputTokens": 1895,
+    "estimatedCostUsd": 0.067884,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301619091896233718268d9d6tKeXXLgO",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-19-14-920Z-42-vines.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:22:35.113Z",
+    "model": "gemini-4-carbon",
+    "task": "43-koi",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/components/fish/koiGeometry.ts",
+      "src/components/fish/koi.ts"
+    ],
+    "images": [
+      "output/compare/right.png"
+    ],
+    "inputTokens": 8240,
+    "outputTokens": 2301,
+    "estimatedCostUsd": 0.07898,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301622272150279938268d9d6Z8XzFECK",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-22-35-113Z-43-koi.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:22:35.637Z",
+    "model": "gemini-4-carbon",
+    "task": "43-planter",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/leaf.ts",
+      "src/components/environment/planter.ts"
+    ],
+    "images": [
+      "output/compare/planter.png"
+    ],
+    "inputTokens": 7909,
+    "outputTokens": 1225,
+    "estimatedCostUsd": 0.056136,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301622291374538818268d9d6qRUbsH3d",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-22-35-637Z-43-planter.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:22:37.732Z",
+    "model": "gemini-4-carbon",
+    "task": "43-panel",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/shapes.ts",
+      "src/materials/water.ts",
+      "src/components/typewriter/body.ts"
+    ],
+    "images": [
+      "output/compare/right.png"
+    ],
+    "inputTokens": 11094,
+    "outputTokens": 2135,
+    "estimatedCostUsd": 0.087076,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301622266844826398268d9d6tL7oPzGY",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-22-37-732Z-43-panel.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:22:39.429Z",
+    "model": "gemini-4-carbon",
+    "task": "43-vines",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/leaf.ts",
+      "src/components/plants/vines.ts"
+    ],
+    "images": [
+      "output/compare/vines-right.png",
+      "output/compare/vines-left.png"
+    ],
+    "inputTokens": 9660,
+    "outputTokens": 2994,
+    "estimatedCostUsd": 0.09852,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301622281936606558268d9d6apsy3B7Y",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-22-39-429Z-43-vines.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:23:42.839Z",
+    "model": "gemini-4-carbon",
+    "task": "44-planter",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/materials/standard.ts",
+      "src/geometry/leaf.ts",
+      "src/components/environment/planter.ts"
+    ],
+    "images": [
+      "output/compare/planter.png"
+    ],
+    "inputTokens": 7369,
+    "outputTokens": 1250,
+    "estimatedCostUsd": 0.054476,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301623361700706558268d9d63c0J2lzJ",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-23-42-839Z-44-planter.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:24:09.955Z",
+    "model": "gemini-4-carbon",
+    "task": "45-planter",
+    "files": [
+      "src/components/environment/planter.ts"
+    ],
+    "images": [
+      "output/compare/planter.png"
+    ],
+    "inputTokens": 3954,
+    "outputTokens": 1267,
+    "estimatedCostUsd": 0.041156,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301623599889347268268d9d6lMOIjH52",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-24-09-955Z-45-planter.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:25:08.999Z",
+    "model": "gemini-4-carbon",
+    "task": "46-keys",
+    "files": [
+      "src/scene/layout.ts",
+      "src/components/typewriter/keyboard.ts"
+    ],
+    "images": [],
+    "inputTokens": 3872,
+    "outputTokens": 1462,
+    "estimatedCostUsd": 0.044728,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301625050719345018268d9d6MJgmQd3K",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-25-08-999Z-46-keys.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:25:16.112Z",
+    "model": "gemini-4-carbon",
+    "task": "46-koi",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/components/fish/koiGeometry.ts",
+      "src/components/fish/koi.ts"
+    ],
+    "images": [
+      "output/compare/koi-keyboard.png"
+    ],
+    "inputTokens": 6510,
+    "outputTokens": 2263,
+    "estimatedCostUsd": 0.0713,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301625053703853518268d9d6mEevl2Ge",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-25-16-112Z-46-koi.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:26:05.023Z",
+    "model": "gemini-4-carbon",
+    "task": "47-tsfix",
+    "files": [
+      "src/materials/standard.ts",
+      "src/components/fish/koiGeometry.ts"
+    ],
+    "images": [],
+    "inputTokens": 3952,
+    "outputTokens": 1496,
+    "estimatedCostUsd": 0.045728,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301626002429775708268d9d6gNgpD5sO",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-26-05-023Z-47-tsfix.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:29:01.630Z",
+    "model": "gemini-4-carbon",
+    "task": "48-philo",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/leaf.ts",
+      "src/components/plants/philodendron.ts"
+    ],
+    "images": [
+      "output/compare/right-full.png"
+    ],
+    "inputTokens": 7783,
+    "outputTokens": 747,
+    "estimatedCostUsd": 0.046072,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301628566309444498268d9d6XWrjevYU",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-29-01-630Z-48-philo.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:29:03.317Z",
+    "model": "gemini-4-carbon",
+    "task": "48-bird",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/leaf.ts",
+      "src/components/environment/bird.ts"
+    ],
+    "images": [
+      "output/compare/bird.png"
+    ],
+    "inputTokens": 8367,
+    "outputTokens": 1235,
+    "estimatedCostUsd": 0.058168,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301628583168831248268d9d6uBW7n0B1",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-29-03-317Z-48-bird.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:29:03.893Z",
+    "model": "gemini-4-carbon",
+    "task": "48-vines",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/leaf.ts",
+      "src/components/plants/vines.ts"
+    ],
+    "images": [
+      "output/compare/right-full.png"
+    ],
+    "inputTokens": 8446,
+    "outputTokens": 1573,
+    "estimatedCostUsd": 0.065244,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301628566059178778268d9d61vim6lnm",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-29-03-893Z-48-vines.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:29:04.524Z",
+    "model": "gemini-4-carbon",
+    "task": "48-planter",
+    "files": [
+      "src/scene/layout.ts",
+      "src/components/environment/planter.ts"
+    ],
+    "images": [
+      "output/compare/right-full.png"
+    ],
+    "inputTokens": 4760,
+    "outputTokens": 2127,
+    "estimatedCostUsd": 0.06158,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301628573768125268268d9d6hD38B65y",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-29-04-524Z-48-planter.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:29:04.614Z",
+    "model": "gemini-4-carbon",
+    "task": "48-notch",
+    "files": [
+      "src/scene/layout.ts",
+      "src/geometry/shapes.ts",
+      "src/components/typewriter/body.ts"
+    ],
+    "images": [],
+    "inputTokens": 5517,
+    "outputTokens": 2202,
+    "estimatedCostUsd": 0.066108,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301628593244976948268d9d6Q86lod3T",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-29-04-614Z-48-notch.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:29:09.561Z",
+    "model": "gemini-4-carbon",
+    "task": "48-rightspill",
+    "files": [
+      "src/scene/layout.ts",
+      "src/materials/water.ts",
+      "src/components/water/index.ts"
+    ],
+    "images": [],
+    "inputTokens": 7779,
+    "outputTokens": 3633,
+    "estimatedCostUsd": 0.103776,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301629004185150848268d9d6HCXtTj45",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-29-09-561Z-48-rightspill.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:30:08.513Z",
+    "model": "gemini-4-carbon",
+    "task": "49-planter",
+    "files": [
+      "src/components/environment/planter.ts"
+    ],
+    "images": [],
+    "inputTokens": 2917,
+    "outputTokens": 1273,
+    "estimatedCostUsd": 0.037128,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301630041288605658268d9d6o7oARGDf",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-30-08-513Z-49-planter.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:30:09.701Z",
+    "model": "gemini-4-carbon",
+    "task": "49-bird",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/leaf.ts",
+      "src/components/environment/bird.ts"
+    ],
+    "images": [
+      "output/compare/bird-head.png"
+    ],
+    "inputTokens": 8048,
+    "outputTokens": 1387,
+    "estimatedCostUsd": 0.059932,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301630043768097148268d9d6dS2dpu1V",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-30-09-701Z-49-bird.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:30:11.244Z",
+    "model": "gemini-4-carbon",
+    "task": "49-philo",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/geometry/leaf.ts",
+      "src/components/plants/philodendron.ts"
+    ],
+    "images": [
+      "output/compare/right-full.png"
+    ],
+    "inputTokens": 7618,
+    "outputTokens": 1094,
+    "estimatedCostUsd": 0.052352,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301630054877362848268d9d6Ce7VI9P1",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-30-11-244Z-49-philo.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:30:52.543Z",
+    "model": "gemini-4-carbon",
+    "task": "50-bird",
+    "files": [
+      "src/components/environment/bird.ts"
+    ],
+    "images": [
+      "output/compare/bird-head.png"
+    ],
+    "inputTokens": 4059,
+    "outputTokens": 1387,
+    "estimatedCostUsd": 0.043976,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301630459607099868268d9d6sBh5kkGF",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-30-52-543Z-50-bird.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:30:54.281Z",
+    "model": "gemini-4-carbon",
+    "task": "50-vines",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/components/plants/vines.ts"
+    ],
+    "images": [
+      "output/compare/right-full.png"
+    ],
+    "inputTokens": 7338,
+    "outputTokens": 1594,
+    "estimatedCostUsd": 0.061232,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301630462670600758268d9d6yQxWXLeT",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-30-54-281Z-50-vines.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:31:35.811Z",
+    "model": "gemini-4-carbon",
+    "task": "51-vines",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/components/plants/vines.ts"
+    ],
+    "images": [],
+    "inputTokens": 5099,
+    "outputTokens": 1809,
+    "estimatedCostUsd": 0.056576,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301631306688435618268d9d6GSLA4SpQ",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-31-35-811Z-51-vines.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:31:36.958Z",
+    "model": "gemini-4-carbon",
+    "task": "51-bird",
+    "files": [
+      "src/components/environment/bird.ts"
+    ],
+    "images": [],
+    "inputTokens": 2875,
+    "outputTokens": 1677,
+    "estimatedCostUsd": 0.04504,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301631312158850138268d9d6Qq6jlflC",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-31-36-958Z-51-bird.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:32:00.988Z",
+    "model": "gemini-4-carbon",
+    "task": "52-cleanup",
+    "files": [
+      "src/components/environment/bird.ts",
+      "src/components/plants/vines.ts"
+    ],
+    "images": [],
+    "inputTokens": 4702,
+    "outputTokens": 3119,
+    "estimatedCostUsd": 0.081188,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301631529241290088268d9d6e8Dm0mWR",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-32-00-988Z-52-cleanup.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:50:18.279Z",
+    "model": "gemini-4-carbon",
+    "task": "53-bird",
+    "files": [
+      "src/animation/loop.ts",
+      "src/components/environment/bird.ts"
+    ],
+    "images": [
+      "output/compare/bird.png"
+    ],
+    "inputTokens": 4870,
+    "outputTokens": 1360,
+    "estimatedCostUsd": 0.04668,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301650128102730098268d9d6iqGq2177",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-50-18-279Z-53-bird.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:50:18.439Z",
+    "model": "gemini-4-carbon",
+    "task": "53-philo",
+    "files": [
+      "src/scene/layout.ts",
+      "src/animation/loop.ts",
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/components/plants/philodendron.ts"
+    ],
+    "images": [
+      "output/compare/philodendron.png"
+    ],
+    "inputTokens": 6796,
+    "outputTokens": 1226,
+    "estimatedCostUsd": 0.051704,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301650124082762508268d9d6FkrOTABC",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-50-18-439Z-53-philo.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:50:20.124Z",
+    "model": "gemini-4-carbon",
+    "task": "53-notch",
+    "files": [
+      "src/components/typewriter/body.ts"
+    ],
+    "images": [],
+    "inputTokens": 3780,
+    "outputTokens": 2182,
+    "estimatedCostUsd": 0.05876,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301650144126660358268d9d6GysLJjIe",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-50-20-124Z-53-notch.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:50:20.394Z",
+    "model": "gemini-4-carbon",
+    "task": "53-cascade",
+    "files": [
+      "src/animation/loop.ts",
+      "src/materials/water.ts",
+      "src/geometry/ribbon.ts",
+      "src/components/typewriter/paper.ts",
+      "src/materials/paperArt.ts",
+      "src/components/water/cascade.ts"
+    ],
+    "images": [
+      "output/compare/paper.png"
+    ],
+    "inputTokens": 9630,
+    "outputTokens": 2036,
+    "estimatedCostUsd": 0.07924,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301650117680815298268d9d61U7ReVpR",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-50-20-394Z-53-cascade.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:50:24.182Z",
+    "model": "gemini-4-carbon",
+    "task": "53-rightspill",
+    "files": [
+      "src/scene/layout.ts",
+      "src/components/water/index.ts"
+    ],
+    "images": [],
+    "inputTokens": 6067,
+    "outputTokens": 3762,
+    "estimatedCostUsd": 0.099508,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301650150175418948268d9d67JSM3ZoG",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-50-24-182Z-53-rightspill.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:50:45.459Z",
+    "model": "gemini-4-carbon",
+    "task": "54-syntax",
+    "files": [
+      "src/components/typewriter/body.ts"
+    ],
+    "images": [],
+    "inputTokens": 3848,
+    "outputTokens": 2299,
+    "estimatedCostUsd": 0.061372,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301650390475104608268d9d61ehSVnXv",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-50-45-459Z-54-syntax.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:51:48.205Z",
+    "model": "gemini-4-carbon",
+    "task": "55-philo",
+    "files": [
+      "src/components/plants/philodendron.ts"
+    ],
+    "images": [],
+    "inputTokens": 2509,
+    "outputTokens": 856,
+    "estimatedCostUsd": 0.027156,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301651452191510238268d9d62pZpzcA5",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-51-48-205Z-55-philo.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:51:49.166Z",
+    "model": "gemini-4-carbon",
+    "task": "55-bird",
+    "files": [
+      "src/components/environment/bird.ts"
+    ],
+    "images": [],
+    "inputTokens": 3022,
+    "outputTokens": 1321,
+    "estimatedCostUsd": 0.038508,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301651447038668498268d9d6JriMMM0g",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-51-49-166Z-55-bird.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:51:52.527Z",
+    "model": "gemini-4-carbon",
+    "task": "55-cascade",
+    "files": [
+      "src/geometry/ribbon.ts",
+      "src/materials/water.ts",
+      "src/components/water/cascade.ts"
+    ],
+    "images": [
+      "output/compare/paper.png"
+    ],
+    "inputTokens": 6763,
+    "outputTokens": 1309,
+    "estimatedCostUsd": 0.053232,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301651469157268068268d9d6yod4piwd",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-51-52-527Z-55-cascade.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:52:33.729Z",
+    "model": "gemini-4-carbon",
+    "task": "56-ts",
+    "files": [
+      "src/components/water/index.ts"
+    ],
+    "images": [],
+    "inputTokens": 5405,
+    "outputTokens": 3817,
+    "estimatedCostUsd": 0.09796,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301652240691604998268d9d6J65pz3Re",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-52-33-729Z-56-ts.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:57:57.302Z",
+    "model": "gemini-4-carbon",
+    "task": "57-bird",
+    "files": [
+      "src/materials/palette.ts",
+      "src/materials/standard.ts",
+      "src/components/environment/bird.ts"
+    ],
+    "images": [
+      "output/compare/bird-head.png"
+    ],
+    "inputTokens": 6089,
+    "outputTokens": 1668,
+    "estimatedCostUsd": 0.057716,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301657499040311168268d9d6gpJung9e",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-57-57-302Z-57-bird.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:57:59.289Z",
+    "model": "gemini-4-carbon",
+    "task": "57-cascade",
+    "files": [
+      "src/animation/loop.ts",
+      "src/materials/paperArt.ts",
+      "src/components/water/cascade.ts"
+    ],
+    "images": [
+      "output/tmp/paper-zoom.png"
+    ],
+    "inputTokens": 6279,
+    "outputTokens": 2889,
+    "estimatedCostUsd": 0.082896,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301657498700556108268d9d6bIl8NmPK",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-57-59-289Z-57-cascade.md"
+  },
+  {
+    "timestamp": "2026-11-30T16:59:27.351Z",
+    "model": "gemini-4-carbon",
+    "task": "58-bird",
+    "files": [
+      "src/components/environment/bird.ts"
+    ],
+    "images": [
+      "output/tmp/check.png"
+    ],
+    "inputTokens": 4636,
+    "outputTokens": 1731,
+    "estimatedCostUsd": 0.053164,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301659205866389048268d9d6Ieqa5FLI",
+    "responseFile": "scripts/gmi/responses/2026-11-30T16-59-27-351Z-58-bird.md"
+  },
+  {
+    "timestamp": "2026-11-30T17:00:11.921Z",
+    "model": "gemini-4-carbon",
+    "task": "59-bird",
+    "files": [
+      "src/components/environment/bird.ts"
+    ],
+    "images": [],
+    "inputTokens": 3445,
+    "outputTokens": 1655,
+    "estimatedCostUsd": 0.04688,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301700072291280718268d9d6antdSHb4",
+    "responseFile": "scripts/gmi/responses/2026-11-30T17-00-11-921Z-59-bird.md"
+  },
+  {
+    "timestamp": "2026-11-30T17:00:41.154Z",
+    "model": "gemini-4-carbon",
+    "task": "60-neck",
+    "files": [
+      "src/components/environment/bird.ts"
+    ],
+    "images": [],
+    "inputTokens": 3260,
+    "outputTokens": 1692,
+    "estimatedCostUsd": 0.04688,
+    "actualCostUsd": null,
+    "responseId": "chatcmpl-202611301700361449359018268d9d6sdlexkGe",
+    "responseFile": "scripts/gmi/responses/2026-11-30T17-00-41-154Z-60-neck.md"
+  }
+]

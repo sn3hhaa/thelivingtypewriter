@@ -1,0 +1,31 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Claude Code per-machine settings
+.claude/settings.local.json
+
+# Reference illustration (Linh T Vo, 2025): local art-direction reference only, not redistributed
+assets/reference/*
+!assets/reference/README.md
+
+# Dependencies, builds, caches
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# Renders, frames, stills and comparisons are regenerated locally.
+# The finished film lives in film/, README media in docs/media/.
+output/
+
+# Logs
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
