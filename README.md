@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="docs/media/banner.jpg" alt="The living typewriter — waterfall, koi, vines and a white bird" width="100%">
-</p>
-
 <h1 align="center">THE LIVING TYPEWRITER</h1>
 
 <p align="center">
@@ -14,7 +10,7 @@
   <img src="https://img.shields.io/badge/Three.js-procedural_%2B_GLSL-3b7ea1?style=flat-square" alt="Three.js">
   <img src="https://img.shields.io/badge/Gemini_4_Carbon-scene_code-c9a227?style=flat-square" alt="Gemini 4 Carbon">
   <img src="https://img.shields.io/badge/GMI_Cloud-inference-4b5e3a?style=flat-square" alt="GMI Cloud">
-  <img src="https://img.shields.io/badge/Carbon_cost-%249.83-c9a227?style=flat-square" alt="Carbon cost $9.83">
+  <img src="https://img.shields.io/badge/GMI_cost-~%244-c9a227?style=flat-square" alt="GMI cost about $4">
   <img src="https://img.shields.io/badge/no_models-no_textures-7a2e2e?style=flat-square" alt="No models, no textures">
 </p>
 
@@ -39,8 +35,8 @@ paper bail looks around.
 One fixed isometric camera, one 15-second loop: the last frame flows straight back into the first.
 
 <p align="center">
-  <img src="docs/media/loop.gif" alt="The full loop" width="760"><br>
-  <sub>The loop, downsampled</sub>
+  <a href="film/the-living-typewriter.mp4"><img src="docs/media/loop.webp" alt="The full 15-second loop" width="800"></a><br>
+  <sub>The full 15 s loop (click for the 1080p film)</sub>
 </p>
 
 | | | |
@@ -65,7 +61,7 @@ a crop of the reference next to the current render — and returned complete Typ
 Claude Code wrote the briefs, applied the answers through a guard, rendered, compared and sent the next
 round.
 
-**Result:** 144 requests, 24 of the scene's source files written by Carbon, $9.83 at list price. The
+**Result:** 144 requests, 24 of the scene's source files written by Carbon, about $4 billed by GMI Cloud. The
 scene is fully procedural and deterministic: any frame renders identically on its own.
 
 **Where it falls short:** it is a 3D reading of a painting, not a copy. The wood on the paper is a
@@ -111,7 +107,8 @@ flowchart LR
 | Requests | 144 |
 | Tokens | 1,078,279 in · 275,875 out |
 | Images sent | 171 |
-| **Cost** | **$9.83** |
+| **Cost (billed by GMI Cloud)** | **~$4** |
+| Estimate at list price (ledger) | $9.83 |
 
 Every request is logged in [`scripts/gmi/usage-ledger.json`](scripts/gmi/usage-ledger.json) and every
 answer is kept in [`scripts/gmi/responses/`](scripts/gmi/responses/). The first line of each source file

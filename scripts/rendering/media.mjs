@@ -4,7 +4,7 @@
  *
  *   node scripts/rendering/media.mjs [--film film/the-living-typewriter.mp4] [--out docs/media]
  *
- * Writes banner.jpg, poster.jpg, shot_*.jpg (detail crops), loop.gif and
+ * Writes poster.jpg, shot_*.jpg (detail crops), loop.webp and
  * contact_sheet.jpg. Crop boxes are in 1920×1080 film pixels (fixed camera).
  */
 import { spawnSync } from 'node:child_process';
@@ -25,9 +25,8 @@ const ff = (args) => {
 };
 const at = (t, vf, file, q = 3) => ff(['-ss', String(t), '-i', film, '-frames:v', '1', '-vf', vf, '-q:v', String(q), path.join(out, file)]);
 
-// Full frame and a wide banner around the typewriter.
+// Full frame.
 at(3, 'scale=1920:-1', 'poster.jpg', 2);
-at(3, 'crop=1120:500:420:30,scale=1600:-1', 'banner.jpg', 2);
 
 // Detail shots [x, y, w, h] in film pixels, scaled to 640 wide.
 const SHOTS = {
@@ -49,7 +48,7 @@ for (let i = 0; i < 8; i++) at((i * 15) / 8, 'crop=1100:1040:430:20,scale=480:-1
 ff(['-i', path.join(tmp, '%d.jpg'), '-frames:v', '1', '-vf', 'tile=4x2:padding=8:color=white', '-q:v', '3', path.join(out, 'contact_sheet.jpg')]);
 rmSync(tmp, { recursive: true, force: true });
 
-// Loop GIF: whole loop at 10 fps, 560 px wide, two-pass palette (kept small for the README).
-ff(['-i', film, '-vf', 'crop=1100:1040:430:20,fps=10,scale=560:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=128:stats_mode=diff[p];[b][p]paletteuse=dither=bayer:bayer_scale=4:diff_mode=rectangle', path.join(out, 'loop.gif')]);
+// Loop preview for the README: animated WebP (full colour, ~9 MB), whole 15 s loop, 15 fps, 800 px wide.
+ff(['-i', film, '-vf', 'crop=1100:1040:430:20,fps=15,scale=800:-1:flags=lanczos', '-c:v', 'libwebp', '-lossless', '0', '-q:v', '70', '-compression_level', '6', '-preset', 'picture', '-loop', '0', '-an', path.join(out, 'loop.webp')]);
 
 console.log(`wrote README media to ${out}/`);

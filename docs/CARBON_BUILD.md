@@ -43,9 +43,10 @@ Verified from GMI Cloud's `GET /v1/models` for this account on 2026-11-30:
 | Input tokens | 1,078,279 |
 | Output tokens | 275,875 |
 | Images sent (reference crops and renders) | 171 |
-| Cost at list price | **$9.83** |
+| **Cost billed by GMI Cloud** | **~$4** |
+| Estimate at list price ($4 / $20 per 1M) | $9.83 |
 
-Every request is in the ledger with its task name, files, images, tokens and cost.
+Every request is in the ledger with its task name, files, images, tokens and list-price estimate. The amount actually billed by GMI Cloud for these requests was about $4 (from the GMI console), lower than the list-price estimate.
 
 ## What worked, and what did not
 
