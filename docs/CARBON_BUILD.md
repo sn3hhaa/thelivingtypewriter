@@ -39,11 +39,11 @@ Verified from GMI Cloud's `GET /v1/models` for this account on 2026-11-30:
 
 | | |
 |---|---:|
-| Requests | 142 |
-| Input tokens | 1,067,068 |
-| Output tokens | 272,890 |
-| Images sent (reference crops and renders) | 169 |
-| Cost at list price | **$9.73** |
+| Requests | 144 |
+| Input tokens | 1,078,279 |
+| Output tokens | 275,875 |
+| Images sent (reference crops and renders) | 171 |
+| Cost at list price | **$9.83** |
 
 Every request is in the ledger with its task name, files, images, tokens and cost.
 
@@ -51,7 +51,7 @@ Every request is in the ledger with its task name, files, images, tokens and cos
 
 - **Small, single-file tasks with explicit numbers worked best.** Whole-file rewrites of several files at
   once came back shortened, with features silently removed.
-- **13 of the 142 answers included files the brief did not ask for** — usually shortened rewrites of shared
+- **13 of the 144 answers included files the brief did not ask for** — usually shortened rewrites of shared
   files (`world.ts`, `layout.ts`, `loop.ts`, `palette.ts`). The apply guard rejected them.
 - **Recurring mistakes** that had to be sent back: `Math.random()` (breaks frame determinism), fractional
   cycle counts (break the seamless loop), "omitted for brevity" placeholders, a do-nothing loop added to

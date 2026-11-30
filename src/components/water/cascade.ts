@@ -1,12 +1,12 @@
+// Written by gemini-4-carbon via GMI Cloud — scripts/gmi/responses/2026-11-30T17-34-38-997Z-61-band.md
 // Written by gemini-4-carbon via GMI Cloud — scripts/gmi/responses/2026-11-30T16-57-59-289Z-57-cascade.md
 import * as THREE from 'three';
 import { ribbon } from '../../geometry/ribbon.ts';
-import { waterfallMaterial, waterSurfaceMaterial, emitter } from '../../materials/water.ts';
+import { waterfallMaterial, emitter } from '../../materials/water.ts';
 import { GORGE } from '../typewriter/paper.ts';
 import type { Component } from '../../scene/types.ts';
 
 const V3 = (x: number, y: number, z: number) => new THREE.Vector3(x, y, z);
-const V2 = (x: number, y: number) => new THREE.Vector2(x, y);
 
 function fall(points: THREE.Vector3[], width: number | ((s: number) => number), o: { speed?: number; opacity?: number; foamTop?: number; foamBottom?: number; order?: number; bulge?: number } = {}) {
   const wFunc = typeof width === 'number' ? () => width : width;
@@ -49,7 +49,12 @@ export function createCascade(paperFrame: THREE.Group): Component {
         const s = k / 4;
         return V3(0.07 * Math.sin(s * Math.PI * 2), yTop - (yTop - nextY) * s, z);
     });
-    const cascade = fall(cascadePts, (s: number) => width * (1 + 0.15 * s), { speed: 1.2 });
+    // Set foamBottom to 0.35 for the final step as requested
+    const isLast = i === GORGE.ledges.length - 1;
+    const cascade = fall(cascadePts, (s: number) => width * (1 + 0.15 * s), { 
+      speed: 1.2, 
+      foamBottom: isLast ? 0.35 : 0.1 
+    });
     group.add(cascade);
 
     group.add(emitter({ 
@@ -63,11 +68,6 @@ export function createCascade(paperFrame: THREE.Group): Component {
       seed: 50 + i 
     }));
   });
-
-  const poolGeo = new THREE.PlaneGeometry(2.2, 0.4);
-  const pool = new THREE.Mesh(poolGeo, waterSurfaceMaterial(V2(2.2, 0.4), { flow: V2(0, -0.15), opacity: 0.7, edgeFoam: 0.5 }));
-  pool.position.set(0, 1.6, z + 0.005);
-  group.add(pool);
 
   paperFrame.add(group);
   return { group };

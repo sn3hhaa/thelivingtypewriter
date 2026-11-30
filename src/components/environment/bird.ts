@@ -1,3 +1,4 @@
+// Written by gemini-4-carbon via GMI Cloud — scripts/gmi/responses/2026-11-30T17-34-40-226Z-61-bird.md
 // Written by gemini-4-carbon via GMI Cloud — scripts/gmi/responses/2026-11-30T17-00-41-154Z-60-neck.md
 import * as THREE from 'three';
 import { paint } from '../../materials/standard.ts';
@@ -46,7 +47,7 @@ export function createBird(): Component {
   bird.add(headGroup);
 
   // White neck filler
-  const neckFiller = new THREE.Mesh(new THREE.SphereGeometry(0.28, 16, 16), paint(C.bird));
+  const neckFiller = new THREE.Mesh(new THREE.SphereGeometry(0.25, 16, 16), paint(C.bird));
   headGroup.add(neckFiller);
 
   const headPts = [
@@ -66,14 +67,20 @@ export function createBird(): Component {
   beak.position.set(-0.32, 0.12, 0);
   headGroup.add(beak);
 
-  // Eyes
+  // Eyes and Highlights
   const eyeMat = paint('#000000');
-  const eyeL = new THREE.Mesh(new THREE.SphereGeometry(0.04, 8, 8), eyeMat);
-  eyeL.position.set(-0.27, 0.13, 0.11);
-  headGroup.add(eyeL);
-  const eyeR = new THREE.Mesh(new THREE.SphereGeometry(0.04, 8, 8), eyeMat);
-  eyeR.position.set(-0.27, 0.13, -0.11);
-  headGroup.add(eyeR);
+  const highlightMat = paint('#FFFFFF');
+
+  const createEye = (zOffset: number) => {
+    const eye = new THREE.Mesh(new THREE.SphereGeometry(0.045, 8, 8), eyeMat);
+    eye.position.set(-0.26, 0.17, zOffset);
+    headGroup.add(eye);
+    const highlight = new THREE.Mesh(new THREE.SphereGeometry(0.012, 8, 8), highlightMat);
+    highlight.position.set(-0.26 - 0.035, 0.17 + 0.015, zOffset);
+    headGroup.add(highlight);
+  };
+  createEye(0.1);
+  createEye(-0.1);
 
   // Wings
   const wingGeom = new THREE.SphereGeometry(1, 16, 16);
@@ -105,7 +112,7 @@ export function createBird(): Component {
       const yaw = 0.4 * osc(t, 3) + 0.2 * osc(t, 7, 0.5);
       const pitch = 0.15 * osc(t, 4, 0.1) + 0.3 * pulse(t, 5, 5.8);
       
-      headGroup.rotation.y = -1.11 + yaw;
+      headGroup.rotation.y = -0.55 + yaw;
       headGroup.rotation.x = pitch;
     }
   };

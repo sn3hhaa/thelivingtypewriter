@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/Three.js-procedural_%2B_GLSL-3b7ea1?style=flat-square" alt="Three.js">
   <img src="https://img.shields.io/badge/Gemini_4_Carbon-scene_code-c9a227?style=flat-square" alt="Gemini 4 Carbon">
   <img src="https://img.shields.io/badge/GMI_Cloud-inference-4b5e3a?style=flat-square" alt="GMI Cloud">
-  <img src="https://img.shields.io/badge/Carbon_cost-%249.73-c9a227?style=flat-square" alt="Carbon cost $9.73">
+  <img src="https://img.shields.io/badge/Carbon_cost-%249.83-c9a227?style=flat-square" alt="Carbon cost $9.83">
   <img src="https://img.shields.io/badge/no_models-no_textures-7a2e2e?style=flat-square" alt="No models, no textures">
 </p>
 
@@ -65,7 +65,7 @@ a crop of the reference next to the current render — and returned complete Typ
 Claude Code wrote the briefs, applied the answers through a guard, rendered, compared and sent the next
 round.
 
-**Result:** 142 requests, 24 of the scene's source files written by Carbon, $9.73 at list price. The
+**Result:** 144 requests, 24 of the scene's source files written by Carbon, $9.83 at list price. The
 scene is fully procedural and deterministic: any frame renders identically on its own.
 
 **Where it falls short:** it is a 3D reading of a painting, not a copy. The wood on the paper is a
@@ -108,10 +108,10 @@ flowchart LR
 |---|---:|
 | Model | `google/gemini-4-carbon` |
 | Price (verified via `/v1/models`) | $4.00 / 1M input · $20.00 / 1M output |
-| Requests | 142 |
-| Tokens | 1,067,068 in · 272,890 out |
-| Images sent | 169 |
-| **Cost** | **$9.73** |
+| Requests | 144 |
+| Tokens | 1,078,279 in · 275,875 out |
+| Images sent | 171 |
+| **Cost** | **$9.83** |
 
 Every request is logged in [`scripts/gmi/usage-ledger.json`](scripts/gmi/usage-ledger.json) and every
 answer is kept in [`scripts/gmi/responses/`](scripts/gmi/responses/). The first line of each source file

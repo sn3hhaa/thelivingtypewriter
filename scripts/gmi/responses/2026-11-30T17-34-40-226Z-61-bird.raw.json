@@ -1,0 +1,122 @@
+{
+  "id": "chatcmpl-202611301734337342024358268d9d6xHjQv5lC",
+  "model": "gemini-4-carbon",
+  "usage": {
+    "prompt_tokens": 4498,
+    "completion_tokens": 1782,
+    "total_tokens": 6280,
+    "billing_usage": {
+      "source": "gemini_chat",
+      "semantic": "gemini",
+      "gemini_usage_metadata": {
+        "promptTokenCount": 4498,
+        "toolUsePromptTokenCount": 0,
+        "candidatesTokenCount": 1782,
+        "totalTokenCount": 6280,
+        "thoughtsTokenCount": 0,
+        "cachedContentTokenCount": 0,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3420
+          },
+          {
+            "modality": "IMAGE",
+            "tokenCount": 1078
+          }
+        ],
+        "toolUsePromptTokensDetails": [],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1782
+          }
+        ]
+      }
+    },
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 3420,
+      "audio_tokens": 0,
+      "image_tokens": 1078
+    },
+    "completion_tokens_details": {
+      "text_tokens": 1782,
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "input_tokens_details": null,
+    "claude_cache_creation_5_m_tokens": 0,
+    "claude_cache_creation_1_h_tokens": 0
+  },
+  "raw": {
+    "choices": [
+      {
+        "finish_reason": "stop"
+      }
+    ],
+    "chunkCount": 76,
+    "lastChunk": {
+      "id": "chatcmpl-202611301734337342024358268d9d6xHjQv5lC",
+      "object": "chat.completion.chunk",
+      "created": 1796060077,
+      "model": "gemini-4-carbon",
+      "system_fingerprint": "",
+      "choices": [],
+      "usage": {
+        "prompt_tokens": 4498,
+        "completion_tokens": 1782,
+        "total_tokens": 6280,
+        "billing_usage": {
+          "source": "gemini_chat",
+          "semantic": "gemini",
+          "gemini_usage_metadata": {
+            "promptTokenCount": 4498,
+            "toolUsePromptTokenCount": 0,
+            "candidatesTokenCount": 1782,
+            "totalTokenCount": 6280,
+            "thoughtsTokenCount": 0,
+            "cachedContentTokenCount": 0,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 3420
+              },
+              {
+                "modality": "IMAGE",
+                "tokenCount": 1078
+              }
+            ],
+            "toolUsePromptTokensDetails": [],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 1782
+              }
+            ]
+          }
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 3420,
+          "audio_tokens": 0,
+          "image_tokens": 1078
+        },
+        "completion_tokens_details": {
+          "text_tokens": 1782,
+          "audio_tokens": 0,
+          "image_tokens": 0,
+          "reasoning_tokens": 0
+        },
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "input_tokens_details": null,
+        "claude_cache_creation_5_m_tokens": 0,
+        "claude_cache_creation_1_h_tokens": 0
+      }
+    }
+  }
+}
